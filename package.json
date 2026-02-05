@@ -1,0 +1,27 @@
+{
+  "name": "cashflow-analyzer",
+  "version": "0.1.0",
+  "description": "A small Node.js library that analyzes personal cash flow from transactions data, producing summaries like monthly income, expenses, net cashflow, and burn rate.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "cashflow",
+    "finance",
+    "transactions",
+    "analyzer",
+    "personal-finance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/test/**/*.test.js"
+    ]
+  }
+}
